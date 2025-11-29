@@ -1,0 +1,173 @@
+ *{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.head{
+    text-align: center;
+    margin-top: 10px;
+}
+.get{
+    width: 250px;
+    height: 250px;
+    background-color: #fff;
+    margin-top: 30px;
+    margin-left: 30px;
+    border-radius: 15px;
+}
+.id{
+    height: 25px;
+    width: 230px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.name{
+    margin-left: 20px;
+    margin-right: 20px; 
+    margin-top: 10px;
+}
+.text{
+     height: 25px;
+    width: 230px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.Email{
+      margin-left: 20px;
+    margin-right: 20px; 
+}
+.Registation{
+     height: 30px;
+    width: 230px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: #0496c7;
+    color: #fff;
+    margin-top: 20px;
+    border-radius: 7px;
+     border-width: 1px;
+}
+body{
+    background-color: #f5f5f5;
+}
+.password{
+     height: 25px;
+    width: 230px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.row{
+  width: 250px;
+    margin-left: 20px;
+  margin-top: 30px;
+}
+.card{
+    margin-left: 200px;
+    display: flex;
+}
+.assest{
+    text-align: center;
+    margin-left: 60px;
+}
+.img{
+    height: 250px;
+    border-radius: 15px;
+    background-color: #fff;
+}
+.successful{
+    margin-top: 20px;
+    margin-left: 60px;
+    font-size: 25px;
+}
+.You{
+    margin-left: 20px; 
+
+}
+.action{
+    margin-top: 30px;
+    margin-left: 30px;
+    width: 250px;
+    height: 250px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+.Login{
+    margin-left: 100px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.input{
+    height: 30px;
+    width: 200px;
+    margin-left: 20px;
+}
+.inpu{
+    height: 30px;
+    width: 200px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.button{
+    height: 30px;
+    width: 200px;
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: #0496c7;
+    border-radius: 7px;
+     border-width: 1px;
+     color: #fff;
+}
+.Forget{
+   margin-left: 50px; 
+   margin-top: 20px;
+}
+.Profile{
+    text-align: center;
+    margin-left: 230px;
+    width: 270px;
+    margin-top: 20px;
+    border-radius: 15px;
+    background-color: #fff;
+    height: 250px;
+}
+.edit{
+    background-color: #0496c7;
+    width: 150px;
+    border-radius: 5px;
+    height: 30px;
+    color: #fff;
+    border-width: 1px;
+}
+.title{
+    display: flex;
+}
+.Action{
+    margin-left: 30px;
+    margin-top: 20px;
+    width: 250px;
+    height: 250px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+.Setting{
+    text-align: center;
+    margin-top: 10px;
+}
+.Logout{
+    margin-left: 30px;
+    height: 30px;
+    margin-top: 20px;
+    width: 200px;
+    color: #000;
+    padding-left: 10px;
+}
+.user{
+    margin-top: 10px;
+}
+
+
+
+
+
+
